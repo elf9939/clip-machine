@@ -129,6 +129,7 @@ https://clips.kick.com/clips/9b/clip_01M85E8JTK4WPJNF9NE1TPFGWM/playlist.m3u8
 https://clips.kick.com/clips/9c/clip_01M7Q5D4RT32VTXCT0BC3FCK23/playlist.m3u8
 https://clips.kick.com/clips/9e/clip_01M793F5VKQVGS4JAP94P8ZZD0/playlist.m3u8
 https://clips.kick.com/clips/9e/clip_01M7K7W2GYX88RP8M2H51KA9FG/playlist.m3u8
+https://clips.kick.com/clips/a1/clip_01M8T3V7WNJJWNPQM1ME99NXY0/master.m3u8
 https://clips.kick.com/clips/a2/clip_01M8QWAQYX5ZF4GMR26H6EVE4P/master.m3u8
 https://clips.kick.com/clips/a3/clip_01M7RQHWTXGT315139X9S2GRK9/playlist.m3u8
 https://clips.kick.com/clips/a3/clip_01M7SVMD6H4QBZ02NZFB4R6BJC/playlist.m3u8
@@ -555,6 +556,7 @@ https://www.twitch.tv/kaicenat/clip/DepressedCalmZebraKippa-L2vTmONBqjE5eNmr
 https://www.twitch.tv/kaicenat/clip/DifficultTrustworthyCobblerRaccAttack-eZdV25Nhm-1NTlM2
 https://www.twitch.tv/kaicenat/clip/DirtyAnimatedEggnogKevinTurtle-_6fTaisd09flsZ9g
 https://www.twitch.tv/kaicenat/clip/ElatedCulturedAsparagusTheTarFu-FGZmqGSY0OJ_vb_4
+https://www.twitch.tv/kaicenat/clip/EnergeticTenaciousBeefHeyGuys-Xca2IeX7gsjuWKbt
 https://www.twitch.tv/kaicenat/clip/EnjoyableKawaiiHornetDAESuppy-4qCR_Hz5ttCFY0bs
 https://www.twitch.tv/kaicenat/clip/EnjoyableTardyVultureBibleThump-Z0rKvlYlrBYBx2hN
 https://www.twitch.tv/kaicenat/clip/EntertainingAbstruseClamKappaPride-UEeHEp_c0PYYoY_O
@@ -673,6 +675,7 @@ https://www.twitch.tv/kaicenat/clip/PunchySpeedyCasetteRalpherZ-oNhHMUfHYqCFg6lg
 https://www.twitch.tv/kaicenat/clip/PuzzledNurturingJamDogFace-YnW9GFkZfY2J7uS6
 https://www.twitch.tv/kaicenat/clip/PuzzledSecretiveTofuJebaited-dMZ_HMBnFZjg-bM-
 https://www.twitch.tv/kaicenat/clip/RamshackleHelpfulAsparagusPJSugar-LyI9AL1lY1RzOwDZ
+https://www.twitch.tv/kaicenat/clip/ReliablePolishedDaikonPoooound-JP59OEwZBVEehUZy
 https://www.twitch.tv/kaicenat/clip/RenownedFragileSpiderKappaClaus-9umuBm1hgYhe6XpW
 https://www.twitch.tv/kaicenat/clip/RenownedTenderPterodactylTwitchRPG-avHOK3MkgGFmv52x
 https://www.twitch.tv/kaicenat/clip/RenownedTransparentShieldSaltBae-kXSWdrsMo29BYzrH
