@@ -13,4 +13,4 @@ Hashtags pool: #kaicenat #kai #amp #streamer #funny #fyp
 Top posts this week — make more like these:
 - 942 views: "Kai is already struggling in GTA 6 😭 Follow for every Kai GT"
 - 838 views: "Kai was stressed out 😭 Follow for every Kai stream 🔥 #gta6 #"
-- 832 views: "He wasn't even looking behind him 💀 Follow for every Kai GTA"
+- 833 views: "He wasn't even looking behind him 💀 Follow for every Kai GTA"
