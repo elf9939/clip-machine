@@ -9,8 +9,8 @@ Hashtags pool: #kaicenat #kai #amp #streamer #funny #fyp
 - Hooks can name GTA 6 when it fits ("GTA 6 physics are insane", "First time in GTA 6 and…"). Never claim something happens that doesn't.
 - Hashtags must include #gta6 and #gtavi, plus 2-3 that fit (#gaming #gta #fyp, the streamer's name).
 
-## What is working (auto-updated 2026-12-02)
+## What is working (auto-updated 2026-12-03)
 Top posts this week — make more like these:
 - 942 views: "Kai is already struggling in GTA 6 😭 Follow for every Kai GT"
-- 837 views: "Kai was stressed out 😭 Follow for every Kai stream 🔥 #gta6 #"
-- 430 views: "He really sold the entire run 😭 Follow for every Kai GTA 6 s"
+- 838 views: "Kai was stressed out 😭 Follow for every Kai stream 🔥 #gta6 #"
+- 832 views: "He wasn't even looking behind him 💀 Follow for every Kai GTA"
