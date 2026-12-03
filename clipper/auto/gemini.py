@@ -1,6 +1,7 @@
 # Tiny Gemini (free tier) client. Key lives in ~/.gemini_key (saved by ~/Projects/clipper/auto/add-gemini-key.sh).
 import json, os, urllib.request
-MODELS = ['gemini-3.8-flash', 'gemini-flash-latest', 'gemini-3.5-flash']
+# The last three are smaller backups, used only when the main ones are overloaded (all three were down on 2026-12-03).
+MODELS = ['gemini-3.8-flash', 'gemini-flash-latest', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest']
 
 def ask_json(prompt):
     key = open(os.path.expanduser('~/.gemini_key')).read().strip()
