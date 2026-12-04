@@ -163,6 +163,7 @@ https://clips.kick.com/clips/c3/clip_01M7RK38116RN8MZBNDHJCRM21/playlist.m3u8
 https://clips.kick.com/clips/c3/clip_01M8QTYAAZY6JY3442H5S6EZ33/master.m3u8
 https://clips.kick.com/clips/c4/clip_01M86N0J1JVK9MAV8FZNM7GD67/playlist.m3u8
 https://clips.kick.com/clips/c8/clip_01M8854A88EJQHCP4W0PW0SH05/master.m3u8
+https://clips.kick.com/clips/c8/clip_01M8ZA4YX9HAFF2N4AXH5QAKC0/master.m3u8
 https://clips.kick.com/clips/ca/clip_01M7R58SAWXXPMD5ZPCFB98SZV/playlist.m3u8
 https://clips.kick.com/clips/ca/clip_01M7XP4VVD00YVZPHGR13GPDVR/playlist.m3u8
 https://clips.kick.com/clips/cc/clip_01M7P0F80NWGF3S21VKPHJYGZ6/playlist.m3u8
