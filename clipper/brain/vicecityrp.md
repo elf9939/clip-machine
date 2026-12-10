@@ -4,8 +4,8 @@ Hooks: describe the situation: "Cop almost runs Nino over, then argues".
 Hashtags pool: #gtarp #nopixel #gta5 #roleplay #fyp #ramee #buddha
 Avoid: clips that are just menus/inventory with no talking.
 
-## What is working (auto-updated 2026-12-09)
+## What is working (auto-updated 2026-12-10)
 Top posts this week — make more like these:
-- 4395 views: "Chatterbox really called to flex his spying 💀 Follow for mor"
-- 1025 views: "He is actually losing it 💀 Follow for every Ramee stream 🔥 #"
-- 614 views: "The crew life is definitely something else 💀 Follow so you n"
+- 4509 views: "Chatterbox really called to flex his spying 💀 Follow for mor"
+- 1029 views: "He is actually losing it 💀 Follow for every Ramee stream 🔥 #"
+- 618 views: "The crew life is definitely something else 💀 Follow so you n"
