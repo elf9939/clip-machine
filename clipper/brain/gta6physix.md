@@ -4,7 +4,8 @@ Hooks: "He got launched into orbit", "His car flipped on literally nothing".
 Hashtags pool: #gta5 #gta6 #gtaphysics #gaming #fail #funny #fyp
 Best so far: ragdoll / car flip clips (231 views on "ragdolled into another dimension").
 
-## What is working (auto-updated 2026-12-12)
+## What is working (auto-updated 2026-12-13)
 Top posts this week — make more like these:
-- 0 views: "Surfacing right into the crossfire 💀 Follow for more wild GT"
-- 0 views: "xQc asks the question nobody wants to hear 👀 Follow so you n"
+- 956 views: "xQc can't stop hitting headshots #xqc #gta #gta6 #aim #fyp"
+- 949 views: "xQc clipped straight through the map 😭 #xqc #gta #gta6 #glit"
+- 932 views: "GTA physics never make any sense 💀 #gta5 #gta6 #gtaphysics #"
