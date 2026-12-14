@@ -4,7 +4,7 @@ Hooks: "<Streamer> completely lost it after...", "<Streamer> did NOT expect this
 Hashtags pool: #xqc #jynxzi #lacy #caseoh #stableronaldo #streamer #drama #funny #fyp #crashout
 Avoid: Sneako political/religious rants (always skip those).
 
-## What is working (auto-updated 2026-12-13)
+## What is working (auto-updated 2026-12-14)
 Top posts this week — make more like these:
 - 658 views: "The coconuts did him dirty 💀 Follow for daily streamer crash"
 - 506 views: "She instantly regretted missing that turn 💀 Follow for daily"
