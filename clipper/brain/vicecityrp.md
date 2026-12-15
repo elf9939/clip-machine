@@ -4,8 +4,8 @@ Hooks: describe the situation: "Cop almost runs Nino over, then argues".
 Hashtags pool: #gtarp #nopixel #gta5 #roleplay #fyp #ramee #buddha
 Avoid: clips that are just menus/inventory with no talking.
 
-## What is working (auto-updated 2026-12-14)
+## What is working (auto-updated 2026-12-15)
 Top posts this week — make more like these:
 - 616 views: "The ultimate betrayal in Los Santos 😭 Follow for more GTA RP"
-- 579 views: "Marrying in Los Santos just for tax benefits 😭 Follow for ev"
-- 424 views: "Normie actually stayed solid under pressure 😭 Follow for dai"
+- 586 views: "Marrying in Los Santos just for tax benefits 😭 Follow for ev"
+- 429 views: "Normie actually stayed solid under pressure 😭 Follow for dai"

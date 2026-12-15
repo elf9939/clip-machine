@@ -7,8 +7,8 @@ Avoid: gambling segments.
 - Never gambling/slots/casino segments, strip clubs or anything sexual (TikTok hides them from For You).
 - Hashtags: #n3on #kick plus 2-3 that fit (#irl #streamer #funny); add #gta6 #gtavi only when it is GTA 6.
 
-## What is working (auto-updated 2026-12-14)
+## What is working (auto-updated 2026-12-15)
 Top posts this week — make more like these:
-- 353 views: "His geography knowledge is completely cooked 💀 Follow for da"
+- 363 views: "His geography knowledge is completely cooked 💀 Follow for da"
 - 327 views: "The hypnosis actually worked 💀 Follow for daily N3on moments"
-- 313 views: "He was doing anything to avoid answering 💀 Follow for daily "
+- 321 views: "He was doing anything to avoid answering 💀 Follow for daily "
