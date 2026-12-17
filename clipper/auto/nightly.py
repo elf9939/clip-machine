@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Jarvis nightly report: TikTok views per account, best posts, schedule runway, failures, Violet chats, Studio drafts -> text.
+"""Jarvis nightly report: TikTok views per account, best posts, schedule runway, failures, Studio drafts -> text.
    Also writes what's working into each page's Brand Brain so tomorrow's picks learn from it.
 """
 import datetime, json, os, re, subprocess, sys, traceback, urllib.request
@@ -10,8 +10,7 @@ HUB = 'https://post-hub-nine.vercel.app'; KEY = open(os.path.expanduser('~/.post
 YTDLP = os.path.expanduser('~/.local/bin/yt-dlp')
 TT = {'pulseviceclips': ('PulseVice', 'pulsevice', 'cmwcu0zfb008w01lm4h5gv59d'), 'vicecityrpnet': ('ViceCityRP', 'vicecityrp', 'cmwcw1agy009501lmehe4420r'),
       'gta6physixhub': ('GTA6Physix', 'gta6physix', 'cmwcw8bo5009601lmexy736z1'), 'kai_clips_daily_': ('Kai', 'kai', 'cmwcvr8px009401lmtfla7j8u'),
-      'adin_clips_daily': ('Adin', 'adin', 'cmwcvc7ar009101lma8hncs5e'), 'neonpulseclips0': ('N3on', 'n3on', 'cmwcu6hns008x01lm6udwhqus'),
-      'violet_crane': ('Violet', None, 'cmwcte4cb008s01lm82j1ov5u'), 'siennahart9': ('Sienna', None, 'cmwctjf2n008v01lm25sjcuqb')}
+      'adin_clips_daily': ('Adin', 'adin', 'cmwcvc7ar009101lma8hncs5e'), 'neonpulseclips0': ('N3on', 'n3on', 'cmwcu6hns008x01lm6udwhqus')}
 STATS = os.path.join(HERE, 'stats'); os.makedirs(STATS, exist_ok=True)
 
 def hub(path):
@@ -65,11 +64,6 @@ def main():
     failed = [p for p in posts('FAILED') + posts('PARTIAL_FAILURE') if (p.get('updatedAt') or p.get('scheduledAt') or '')[:10] >= (datetime.date.today() - datetime.timedelta(days=1)).isoformat()]
     try: drafts = len(hub('/api/studio').get('drafts', []))
     except Exception: drafts = '?'
-    chats = ''
-    try:
-        r = subprocess.run(['python3', os.path.expanduser('~/Projects/ai-influencers/violet-links/report.py')], capture_output=True, text=True, timeout=120)
-        chats = r.stdout.strip().split('|')[-1].strip()
-    except Exception: pass
     subprocess.run(['python3', os.path.join(HERE, 'views.py')], capture_output=True, text=True, timeout=900)   # refresh combined TikTok + YouTube stats
     try:   # totals from the same history the dashboard shows (TikTok + YouTube)
         hist = hub('/api/agents').get('stats', [])
@@ -79,12 +73,10 @@ def main():
     msg = [f"🌙 Nightly report — {grand:,} total views, TikTok + YouTube" + (f" (+{ggain:,} today)" if ggain else '')] + lines
     best = max((v for v in now.values() if v.get('top')), key=lambda v: v['top']['views'], default=None)
     if best: msg.append(f"🏆 Best post: \"{best['top']['title'][:45]}\" — {best['top']['views']:,} views")
-    if chats: msg.append(f"💬 Violet's site (7 days): {chats}")
     msg.append(f"🎬 Clip Studio drafts waiting: {drafts}")
     if runway: problems.append('Schedule running low: ' + ', '.join(runway))
     if failed: problems.append(f'{len(failed)} post(s) failed in the last day — check Post Hub')
     msg += ['⚠️ ' + p for p in problems] or ['✅ No problems']
-    if chats: status('inbox', 'done', 'Violet: ' + chats)
     send('\n'.join(msg))
 
 if __name__ == '__main__':

@@ -5,7 +5,7 @@ import datetime, json, os, subprocess, urllib.request
 HUB = 'https://post-hub-nine.vercel.app'; KEY = open(os.path.expanduser('~/.posthub_key')).read().strip()
 YTDLP = os.path.expanduser('~/.local/bin/yt-dlp')
 ACCTS = {'pulseviceclips': 'PulseVice', 'vicecityrpnet': 'ViceCityRP', 'gta6physixhub': 'GTA6Physix', 'kai_clips_daily_': 'Kai', 'adin_clips_daily': 'Adin',
-         'neonpulseclips0': 'N3on', 'violet_crane': 'Violet', 'siennahart9': 'Sienna'}
+         'neonpulseclips0': 'N3on'}
 H = {'Content-Type': 'application/json', 'Authorization': 'Bearer ' + KEY, 'Origin': HUB}
 
 def call(path, body=None):
