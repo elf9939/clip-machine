@@ -174,9 +174,10 @@ while any(made[d] < TARGET and tries[d] < (40 if d == 'physix' else 25) for d in
             j = ask_json(f"""You run a TikTok clip page. Page rules:\n{brain(page)}\n
 {owner_feedback(page)}
 Judge ONE raw clip (streamer: {c.get('streamer') or c.get('title','')}, title: {c.get('title','')!r}, {c['views']} views). The owner reviews every clip, so say yes to decent ones; say no only if it breaks a hard rule or truly nothing happens.{' GTA 6 LAUNCH WEEK: on this page ANY funny, hype or wild GTA 6 gameplay moment counts (chases, crashes, fails, NPC chaos, first reactions to the game) — it does NOT have to be a physics fail.' if page == 'gta6physix' else ''}
-Return JSON {{"use": true/false, "why": "short", "start": seconds, "end": seconds (12-45s long, start right before the moment), "hook": "max 55 chars, no emoji, true", "caption": "1 punchy line + emoji\\nFollow line\\n4-5 hashtags incl #gta6 #gtavi (Vice City RP page: #gtarp #nopixel instead; N3on page: #n3on #kick, plus #gta6 only if it is GTA 6)"}}
+Return JSON {{"use": true/false, "why": "short", "start": seconds, "end": seconds (12-45s long, start right before the moment), "hook": "max 55 chars, no emoji, true", "caption": "1 punchy line + emoji\\nFollow line\\n4-5 hashtags incl #gta6 #gtavi (Vice City RP page: #gtarp #nopixel instead; N3on page: #n3on #kick, Kai page: #kaicenat #kai, Adin page: #adinross #adin #kick, plus #gta6 only if it is GTA 6)"}}
 Transcript:\n{tr}""")
         except Exception as e: print('  AI failed', str(e)[:60], flush=True); continue
+        if isinstance(j, list): j = j[0] if j and isinstance(j[0], dict) else {}   # the AI sometimes wraps its answer in a list
         if not j.get('use'): print(f"  {page}: no — {j.get('why','')[:70]}", flush=True); continue
         s0, e0 = max(0.0, float(j['start'])), float(j['end'])
         if not 8 <= e0 - s0 <= 50: s0, e0 = 0.0, min(45.0, words[-1]['e'] + 0.5)
