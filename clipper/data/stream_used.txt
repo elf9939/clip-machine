@@ -63,9 +63,11 @@ https://clips.kick.com/clips/2f/clip_01M8QVGT3SMJR0RYBEJA5FSN1K/master.m3u8
 https://clips.kick.com/clips/32/clip_01M7R3J7AQD83DP4P9T9SD3NHE/playlist.m3u8
 https://clips.kick.com/clips/32/clip_01M7Y7AVBQ0S4WYXVP9Q1XXW4E/playlist.m3u8
 https://clips.kick.com/clips/34/clip_01M8R626SR1EHYAX7M0FHN0167/master.m3u8
+https://clips.kick.com/clips/36/clip_01M7SJ7RR823R46QHGQZE0JBRQ/playlist.m3u8
 https://clips.kick.com/clips/36/clip_01M85N2PBSZQNCSQNHPVFYKTR0/playlist.m3u8
 https://clips.kick.com/clips/36/clip_01M9JGED9C3FX7KHW1HEJFRT5D/master.m3u8
 https://clips.kick.com/clips/37/clip_01M7T1AK360QBPA7SY4VARJDZJ/playlist.m3u8
+https://clips.kick.com/clips/37/clip_01M8P7WQ1ZKY331DCH20M2HZQB/master.m3u8
 https://clips.kick.com/clips/39/clip_01M7RGSQMS5ND2EVC21F0XTP8F/playlist.m3u8
 https://clips.kick.com/clips/3b/clip_01M876CEM6K6M1MKDCEZ9FRFXA/playlist.m3u8
 https://clips.kick.com/clips/3c/clip_01M7QB1PQ1JTDEBN7AFG5XVDKX/playlist.m3u8
@@ -122,6 +124,7 @@ https://clips.kick.com/clips/70/clip_01M7QHCS12NRC4TNK00191XEZF/playlist.m3u8
 https://clips.kick.com/clips/71/clip_01M7P1RJJX07ZYJ9R2HN4VMT2J/playlist.m3u8
 https://clips.kick.com/clips/73/clip_01M87YQQT7TY5D6G3WP1RHHZFM/playlist.m3u8
 https://clips.kick.com/clips/73/clip_01M8QWMQR22NDF08KC4S10ZYX6/master.m3u8
+https://clips.kick.com/clips/75/clip_01M8H58BHMK66BSPV9SH65RS68/master.m3u8
 https://clips.kick.com/clips/75/clip_01M8MYYDHVF5P7SBZH1P7JT1Y6/playlist.m3u8
 https://clips.kick.com/clips/77/clip_01M7VHARZQVS765DPY1KPA9TEK/master.m3u8
 https://clips.kick.com/clips/79/clip_01M7KESG9PK6RNGP21YWGGBX9X/playlist.m3u8
@@ -201,6 +204,7 @@ https://clips.kick.com/clips/c3/clip_01M7RK38116RN8MZBNDHJCRM21/playlist.m3u8
 https://clips.kick.com/clips/c3/clip_01M8QTYAAZY6JY3442H5S6EZ33/master.m3u8
 https://clips.kick.com/clips/c3/clip_01M9QCDWZAP9WJGDTR59WG8JQA/master.m3u8
 https://clips.kick.com/clips/c4/clip_01M86N0J1JVK9MAV8FZNM7GD67/playlist.m3u8
+https://clips.kick.com/clips/c6/clip_01M7X3PV7HX4V8ZZ3D6948SMHH/playlist.m3u8
 https://clips.kick.com/clips/c8/clip_01M8854A88EJQHCP4W0PW0SH05/master.m3u8
 https://clips.kick.com/clips/c8/clip_01M8ZA4YX9HAFF2N4AXH5QAKC0/master.m3u8
 https://clips.kick.com/clips/c8/clip_01M9XSQRETQVV8DXGBW4MT38CR/master.m3u8
@@ -237,6 +241,7 @@ https://clips.kick.com/clips/e4/clip_01M9WMK1YCFHF0ZMBR1V34MSHM/master.m3u8
 https://clips.kick.com/clips/e5/clip_01M8FH886XKJCFJ0784WJ9ABD6/master.m3u8
 https://clips.kick.com/clips/e5/clip_01M9WPPW9WDZYZZG3DNWA63RFQ/master.m3u8
 https://clips.kick.com/clips/e6/clip_01M7QD43VBYRWT5BD03G3VWFMM/playlist.m3u8
+https://clips.kick.com/clips/e8/clip_01M867Y713YV7JDF50X6PDMYD9/playlist.m3u8
 https://clips.kick.com/clips/ec/clip_01M832ZV7QV6D9Q1EA21VKTZBD/playlist.m3u8
 https://clips.kick.com/clips/ee/clip_01M78MXGPS9S0W5ZRPRXTVNCT3/playlist.m3u8
 https://clips.kick.com/clips/ef/clip_01M7QV8QD7ATM5SM59J1HT5QH5/playlist.m3u8
@@ -244,11 +249,13 @@ https://clips.kick.com/clips/ef/clip_01M833PA9B3YJSM06MHCFQJD73/playlist.m3u8
 https://clips.kick.com/clips/f1/clip_01M7Q5Y0AM65WB7NDSEBFCBNQS/playlist.m3u8
 https://clips.kick.com/clips/f1/clip_01M7R0F0ZR2MYG88VDG2D0AEK5/playlist.m3u8
 https://clips.kick.com/clips/f1/clip_01M7R14ZBD7E0AKZ5ANBVH1R3Q/playlist.m3u8
+https://clips.kick.com/clips/f1/clip_01M7T8T5HS1Q4T97YJBJ21BRD5/playlist.m3u8
 https://clips.kick.com/clips/f3/clip_01M82YS5C52NJ1D35882FWTN5F/playlist.m3u8
 https://clips.kick.com/clips/f3/clip_01M9R8G4EKGFEAX1ZTG0ZEBSGR/master.m3u8
 https://clips.kick.com/clips/f4/clip_01M7SAP2DZVSE050ZTQDN00M7J/playlist.m3u8
 https://clips.kick.com/clips/f5/clip_01M7Q51JSHH80CZXCCA0V2ND3A/playlist.m3u8
 https://clips.kick.com/clips/f6/clip_01M7Q6FYJGW75JFBE48H21Q2D4/playlist.m3u8
+https://clips.kick.com/clips/f6/clip_01M8QPFN1TD69C7T1PMRRXJWYT/master.m3u8
 https://clips.kick.com/clips/f8/clip_01M81VT6ZQYG8RHX61TVXM14YK/playlist.m3u8
 https://clips.kick.com/clips/f9/clip_01M7WATNBYNH3X7W5SQRQCA02H/playlist.m3u8
 https://clips.kick.com/clips/fa/clip_01M9WEZSCFEGKFF2GCQ7QS38F0/master.m3u8
