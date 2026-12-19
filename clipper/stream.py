@@ -13,7 +13,7 @@ from faster_whisper import WhisperModel
 
 TARGET = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 ORDER = ['physix', 'pulsevice', 'n3on', 'adin', 'kai', 'vicecityrp']
-PAUSED = {'adin', 'physix'}   # physix: TikTok restricted Nov 19 (every post 0 views)   # Nov 19: all 7 recent Adin TikToks restricted — no new clips until we know why
+PAUSED = set()   # Dec 19: owner restarted all 6 pages. Was {'adin', 'physix'}   # physix: TikTok restricted Nov 19 (every post 0 views)   # Nov 19: all 7 recent Adin TikToks restricted — no new clips until we know why
 ORDER = [d for d in ORDER if d not in PAUSED]
 if os.environ.get('STREAM_PAGES'): ORDER = [d for d in ORDER if d in os.environ['STREAM_PAGES'].split(',')]   # cloud: each runner takes some pages
 STOP_AT = time.time() + 60 * float(os.environ.get('STREAM_MINUTES') or 1e6)   # cloud: stop starting new clips before the time limit
@@ -26,7 +26,7 @@ USED = os.path.join(HERE, 'data', 'stream_used.txt')   # saved back to the repo 
 used = set(open(USED).read().split()) if os.path.exists(USED) else set()
 BIN = os.path.expanduser('~/.local/bin')
 MIN_POOL, MIN_OWN = 150, 40          # minimum clip views: other streamers' clips must be proven; a page's own streamer just can't be dead
-AUTO = {'pulsevice', 'vicecityrp', 'kai', 'n3on'}   # Nov 22: owner switched ALL active pages to auto-approve (app too laggy to review). adin/physix stay paused (PAUSED / WANT=0)
+AUTO = {'pulsevice', 'vicecityrp', 'gta6physix', 'kai', 'adin', 'n3on'}   # Dec 19: all 6 pages on.   # Nov 22: owner switched ALL active pages to auto-approve (app too laggy to review). adin/physix stay paused (PAUSED / WANT=0)
 MAIN = {'kai': 'kaicenat', 'adin': 'adinross', 'n3on': 'n3on'}   # fan pages: their own streamer
 
 
@@ -186,7 +186,7 @@ Transcript:\n{tr}""")
         try:
             job = {'src': mp4, 'words': wp, 'mwords': wp, 'start': s0, 'end': e0, 'hook': j['hook'], 'out': out, 'layout': 'full', 'cx': 0.5, 'mascot': page}
             render(job)
-            ok, why = inspect(out, job, j, need6=page not in ('vicecityrp', 'n3on') and not c.get('kick') and not c.get('gta6'))   # the AI watches the finished clip
+            ok, why = inspect(out, job, j, need6=page not in ('vicecityrp', 'n3on', 'kai', 'adin') and not c.get('kick') and not c.get('gta6'))   # the AI watches the finished clip
             if not ok: print(f'  {page}: inspector dropped it — {why}', flush=True); continue
             u = hub('/api/upload', {'files': [{'fileName': n + '.mp4', 'mimeType': 'video/mp4'}]})['urls'][0]
             code = subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code}', '--retry', '3', '-X', 'PUT', '-H', 'Content-Type: video/mp4', '--data-binary', '@' + out, u['uploadUrl']], capture_output=True, text=True).stdout

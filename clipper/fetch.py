@@ -20,11 +20,11 @@ ENGLISH_GTA6 = {'xqc', 'asmongold', 'n3on', 'adinross', 'kaicenat', 'jynxzi', 'l
 # page -> list of (platform, channel, how many, filter)
 PAGES = {   # GTA 6 launch (Nov 18): every page is GTA 6 except Vice City RP, which stays GTA RP (GTA V servers)
     'kai':        [('twitchcat', 'kaicenat', 10, None), ('twitch', 'kaicenat', 10, None)],   # Kai's clips labeled GTA 6 by Twitch first, then his other clips (AI checks)                                    # Twitch has no game label: the AI inspector keeps only GTA 6 clips
-    'adin':       [('kick', 'adinross', 9, GTA6)],
+    'adin':       [('kick', 'adinross', 9, NO_GAMBLING)],   # Dec 19: back on, any non-gambling Adin moment (he mostly streams slots now)
     'n3on':       [('kick', 'n3on', 12, NO_GAMBLING)],   # Nov 19: N3on's normal stream clips (IRL etc.) did 1-3K views on YouTube; GTA 6 only left the page empty
     'pulsevice':  [('kickcat', 'grand-theft-auto-vi', 10, None), ('twitchcat', 'Grand Theft Auto VI', 10, None), ('kick', 'xqc', 4, GTA6), ('kick', 'asmongold', 4, GTA6),
                    ('twitch', 'lacy', 4, None), ('twitch', 'jynxzi', 4, None), ('twitch', 'caseoh_', 3, None), ('twitch', 'stableronaldo', 3, None)],   # Twitch: AI keeps only GTA 6
-    'vicecityrp': [('kick', 'buddha', 6, GTA5), ('kick', 'dasmehdi', 3, GTA5), ('kick', 'ramee', 3, GTA5)],
+    'vicecityrp': [('kick', 'buddha', 6, GTA5), ('kick', 'dasmehdi', 3, GTA5), ('kick', 'ramee', 3, GTA5), ('twitchcat', 'Grand Theft Auto V', 8, None)],   # Dec 19: Twitch GTA V (RP) category added, Kick RP ran dry
     'physix':     [('kickcat', 'grand-theft-auto-vi', 14, None), ('twitchcat', 'Grand Theft Auto VI', 14, None), ('kick', 'xqc', 4, GTA6)],   # Twitch shroud/summit1g dropped Nov 18: they were playing WoW, not GTA 6
 }
 
@@ -95,7 +95,7 @@ def _twitch_keys():
     return cid, sec
 
 
-def twitch_cat_list(game='Grand Theft Auto VI', hours=24, only=None):
+def twitch_cat_list(game='Grand Theft Auto VI', hours=48, only=None):
     """Most-viewed English clips in Twitch's GTA 6 category (official Helix API)."""
     import datetime, urllib.parse
     cid, sec = _twitch_keys()

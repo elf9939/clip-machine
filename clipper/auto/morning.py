@@ -10,9 +10,9 @@ from gemini import ask_json
 PY = os.path.join(ROOT, '.venv', 'bin', 'python')
 HUB_BATCH = os.path.expanduser('~/Projects/post-hub/batches')
 DIR2PAGE = {'pulsevice': 'pulsevice', 'vicecityrp': 'vicecityrp', 'physix': 'gta6physix', 'kai': 'kai', 'adin': 'adin', 'n3on': 'n3on'}
-AUTO = {'pulsevice', 'vicecityrp', 'kai', 'n3on'}   # Nov 22: ALL active pages auto-post (owner: app too laggy to approve). Was: Vice City RP auto-posts (owner said Nov 18 it needs no approval); GTA 6 pages stay in APPROVAL MODE (Nov 18, GTA 6 launch): clips wait in Clip Studio; approving schedules TikTok + YouTube together. Restore {'pulsevice','vicecityrp','gta6physix','kai','adin','n3on'} to auto-post again.
+AUTO = {'pulsevice', 'vicecityrp', 'gta6physix', 'kai', 'adin', 'n3on'}   # Dec 19: owner restarted all 6 pages.   # Nov 22: ALL active pages auto-post (owner: app too laggy to approve). Was: Vice City RP auto-posts (owner said Nov 18 it needs no approval); GTA 6 pages stay in APPROVAL MODE (Nov 18, GTA 6 launch): clips wait in Clip Studio; approving schedules TikTok + YouTube together. Restore {'pulsevice','vicecityrp','gta6physix','kai','adin','n3on'} to auto-post again.
 # AUTO = {'pulsevice', 'vicecityrp', 'gta6physix', 'kai', 'adin', 'n3on'}   # pages that schedule themselves (no approval needed)
-WANT = {'pulsevice': 6, 'vicecityrp': 5, 'gta6physix': 0, 'kai': 5, 'adin': 0, 'n3on': 5}   # adin paused Nov 19 (all recent TikToks restricted)   # drafts per morning
+WANT = {'pulsevice': 6, 'vicecityrp': 5, 'gta6physix': 5, 'kai': 5, 'adin': 5, 'n3on': 5}   # Dec 19: all 6 pages back on   # adin paused Nov 19 (all recent TikToks restricted)   # drafts per morning
 LOG = open(os.path.join(HERE, 'morning.log'), 'a')
 
 def log(*a):
@@ -95,7 +95,7 @@ RAW CLIPS:
 
 MIN_PER_PAGE = 3   # never finish a run with an empty page
 TWITCH_STREAMERS = {'kaicenat', 'lacy', 'jynxzi', 'caseoh_', 'stableronaldo', 'shroud', 'summit1g'}
-GTA6_PAGES = {'kai', 'adin', 'pulsevice', 'gta6physix'}   # n3on: any good N3on moment (not gambling)   # GTA 6 launch: only GTA 6 clips on these pages
+GTA6_PAGES = {'pulsevice', 'gta6physix'}   # Dec 19: Kai/Adin back to their best moments (GTA 6-only left them empty)   # n3on: any good N3on moment (not gambling)   # GTA 6 launch: only GTA 6 clips on these pages
 RUN_STARTED = datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%S')
 
 def main():

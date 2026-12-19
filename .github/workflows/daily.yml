@@ -59,6 +59,9 @@ jobs:
           ln -sfn "$GITHUB_WORKSPACE/post-hub" ~/Projects/post-hub
           umask 077; printf '%s' "$PH_KEY" > ~/.posthub_key; printf '%s' "$GEMINI_KEY" > ~/.gemini_key
       - name: Clips (fetch, AI pick, cut, schedule)
+        env:
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
         run: clipper/.venv/bin/python clipper/auto/morning.py
       - name: Nightly report
         if: always()
