@@ -160,7 +160,7 @@ def main(batch):
             got = 0
             for c in cands:
                 if got >= want: break
-                if c['dur'] and c['dur'] > 90: continue
+                if c['dur'] and c['dur'] > 180: continue   # Dec 19: was 90; Kick clips run up to 180s and the AI trims a 12-45s moment
                 n += 1; mp4 = os.path.join(d, f'{n:02d}.mp4')
                 cmd = ['nice', '-n', '10', YTDLP, '-q', '--ffmpeg-location', BIN, '-f', 'best[height<=1080]/best', '-o', mp4]
                 if c['kick']: cmd[4:4] = ['--hls-prefer-native', '--add-header', f'User-Agent:{UA}']
