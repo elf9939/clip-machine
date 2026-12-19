@@ -9,6 +9,6 @@ Avoid: gambling segments.
 
 ## What is working (auto-updated 2026-12-19)
 Top posts this week — make more like these:
-- 418 views: "He was doing anything to avoid answering 💀 Follow for daily "
-- 396 views: "N3on forgot what country he was streaming in 💀 Follow for da"
-- 344 views: "Is 2 showers a day actually crazy? 😭 Follow so you don't mis"
+- 424 views: "He was doing anything to avoid answering 💀 Follow for daily "
+- 398 views: "N3on forgot what country he was streaming in 💀 Follow for da"
+- 347 views: "Is 2 showers a day actually crazy? 😭 Follow so you don't mis"
