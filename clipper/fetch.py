@@ -66,22 +66,28 @@ def kick_cat_list(slug):
 
 
 def kick_list(ch, flt):
+    """A channel's most-viewed clips: day, week and month, paging through Kick's cursor (Dec 19: page 1 alone ran dry for N3on/Adin)."""
     out = []
-    for span in ('day', 'week'):
-        data = {}
-        for k in range(4):   # Kick throttles cloud servers (429 or an empty list): wait and retry instead of giving up on the page
-            try:
-                req = urllib.request.Request(f'https://kick.com/api/v2/channels/{ch}/clips?sort=view&time={span}', headers={'User-Agent': UA, 'Accept': 'application/json'})
-                data = json.load(urllib.request.urlopen(req, timeout=30))
-                if data.get('clips'): break
-                print(f'  kick list empty for {ch} ({span}), retrying', flush=True)
-            except Exception as e: print('  kick list failed', ch, span, str(e)[:60], flush=True)
-            import time; time.sleep(8 * (k + 1))
-        for c in data.get('clips', []):
-            if flt and not flt(c): continue
-            if c['clip_url'] in used or any(c['clip_url'] == o['url'] for o in out): continue
-            out.append({'url': c['clip_url'], 'title': c.get('title', ''), 'views': c.get('views', 0), 'kick': True,
-                        'dur': c.get('duration', 0)})
+    for span in ('day', 'week', 'month'):
+        cur = None
+        for pg in range(5):
+            data = {}
+            for k in range(4 if pg == 0 else 2):   # Kick throttles cloud servers (429 or an empty list): wait and retry instead of giving up on the page
+                try:
+                    req = urllib.request.Request(f'https://kick.com/api/v2/channels/{ch}/clips?sort=view&time={span}' + (f'&cursor={cur}' if cur else ''), headers={'User-Agent': UA, 'Accept': 'application/json'})
+                    data = json.load(urllib.request.urlopen(req, timeout=30))
+                    if data.get('clips') or span == 'day': break
+                    print(f'  kick list empty for {ch} ({span}), retrying', flush=True)
+                except Exception as e: print('  kick list failed', ch, span, str(e)[:60], flush=True)
+                import time; time.sleep(8 * (k + 1))
+            for c in data.get('clips', []):
+                if flt and not flt(c): continue
+                if c['clip_url'] in used or any(c['clip_url'] == o['url'] for o in out): continue
+                out.append({'url': c['clip_url'], 'title': c.get('title', ''), 'views': c.get('views', 0), 'kick': True,
+                            'dur': c.get('duration', 0)})
+            cur = data.get('nextCursor')
+            if not cur or len(out) >= 60: break
+        if len(out) >= 60: break
     return out
 
 
