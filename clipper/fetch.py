@@ -123,7 +123,31 @@ def twitch_cat_list(game='Grand Theft Auto VI', hours=48, only=None):
     return out
 
 
+def twitch_helix_chan(ch, days=30):
+    """A streamer's most-viewed clips from the last `days` days (official Helix API, works from cloud servers)."""
+    import datetime, urllib.parse
+    cid, sec = _twitch_keys()
+    tok = json.load(urllib.request.urlopen(urllib.request.Request('https://id.twitch.tv/oauth2/token', data=urllib.parse.urlencode({'client_id': cid, 'client_secret': sec, 'grant_type': 'client_credentials'}).encode()), timeout=30))['access_token']
+    H = {'Client-Id': cid, 'Authorization': 'Bearer ' + tok}
+    get = lambda path: json.load(urllib.request.urlopen(urllib.request.Request('https://api.twitch.tv/helix/' + path, headers=H), timeout=30))
+    bid = get('users?login=' + ch)['data'][0]['id']
+    since = (datetime.datetime.utcnow() - datetime.timedelta(days=days)).strftime('%Y-%m-%dT%H:%M:%SZ')
+    out, cur = [], None
+    for _ in range(3):
+        d = get(f'clips?broadcaster_id={bid}&first=100&started_at={since}' + (f'&after={cur}' if cur else ''))
+        for c in d['data']:
+            if c['url'] in used: continue
+            out.append({'url': c['url'], 'title': c['title'], 'views': c['view_count'], 'kick': False, 'dur': c.get('duration', 0)})
+        cur = (d.get('pagination') or {}).get('cursor')
+        if not cur: break
+    return out
+
+
 def twitch_list(ch):
+    try:   # Dec 20: Helix first (30 days of clips); the yt-dlp page scrape only saw ~25 and came back empty for Kai
+        out = twitch_helix_chan(ch)
+        if out: return out
+    except Exception as e: print(f'  helix clips failed for {ch}: {e}', flush=True)
     out = []
     for rng in ('24hr', '7d'):
         r = subprocess.run([YTDLP, '--flat-playlist', '--playlist-end', '25', '--print', '%(url)s\t%(view_count)s\t%(title)s',

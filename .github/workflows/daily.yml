@@ -27,7 +27,7 @@ jobs:
     needs: once
     if: needs.once.outputs.go == 'yes'
     runs-on: ubuntu-latest
-    timeout-minutes: 110
+    timeout-minutes: 170
     env:
       CLOUD: '1'
       SSL_CERT_FILE: /etc/ssl/certs/ca-certificates.crt
@@ -59,6 +59,7 @@ jobs:
           ln -sfn "$GITHUB_WORKSPACE/post-hub" ~/Projects/post-hub
           umask 077; printf '%s' "$PH_KEY" > ~/.posthub_key; printf '%s' "$GEMINI_KEY" > ~/.gemini_key
       - name: Clips (fetch, AI pick, cut, schedule)
+        timeout-minutes: 150   # Dec 20: stop the clip step before the job limit so the memory-save step still runs
         env:
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}

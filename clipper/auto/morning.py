@@ -227,13 +227,13 @@ def main():
         hub = 'https://post-hub-nine.vercel.app'; key = open(os.path.expanduser('~/.posthub_key')).read().strip()
         hdr = {'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key, 'Origin': hub}
         call = lambda path, body=None: json.load(urllib.request.urlopen(urllib.request.Request(hub + path, data=json.dumps(body).encode() if body else None, headers=hdr), timeout=240))
-        allp = call('/api/posts?all=1')['posts']; yt_have = {(p['platforms'][0]['accountName'], (p.get('mediaUrls') or [''])[0]) for p in allp if p['platforms'][0]['platform'] == 'YOUTUBE'}
+        allp = call('/api/posts?all=1')['posts']; yt_have = {(p['platforms'][0]['accountName'], (p.get('mediaUrls') or [''])[0].rsplit('/', 1)[-1]) for p in allp if p['platforms'][0]['platform'] == 'YOUTUBE'}   # Dec 20: match by file name; each upload gets a new CDN folder, so full URLs never matched and Studio-approved clips were posted to YouTube twice
         sent = 0
         for p in allp:
             pl = p['platforms'][0]
             if p['status'] != 'SCHEDULED' or pl['platform'] != 'TIKTOK' or pl['accountName'] not in PAIR or (p.get('createdAt') or '') < RUN_STARTED: continue
             media = (p.get('mediaUrls') or pl.get('mediaUrls') or [None])[0]
-            if not media or any(m == media for _, m in yt_have): continue
+            if not media or any(m == media.rsplit('/', 1)[-1] for _, m in yt_have): continue
             r = call('/api/post', {'accountIds': [PAIR[pl['accountName']][0]], 'contentType': 'VIDEO', 'text': p['text'], 'mediaUrls': [media], 'scheduledAt': p['scheduledAt']})
             sent += bool((r.get('results') or [{}])[0].get('ok'))
         log('youtube shorts cross-posted:', sent)
