@@ -4,8 +4,8 @@ Hooks: describe the situation: "Cop almost runs Nino over, then argues".
 Hashtags pool: #gtarp #nopixel #gta5 #roleplay #fyp #ramee #buddha
 Avoid: clips that are just menus/inventory with no talking.
 
-## What is working (auto-updated 2026-12-19)
+## What is working (auto-updated 2026-12-21)
 Top posts this week — make more like these:
-- 496 views: "No loyalty in the city 💀 Follow for daily GTA RP clips 🔥 #gt"
-- 370 views: "He actually won $250k from the police 😭 Follow for daily GTA"
-- 360 views: "Lang's getaway went completely sideways 💀 Follow for more GT"
+- 3667 views: "This escape actually worked 🤡 Follow for the best NoPixel mo"
+- 1057 views: "He really can't stay out of trouble 😭 Follow so you don't mi"
+- 384 views: "This crusher is actually insane 💰 Follow for daily GTA RP cl"
