@@ -212,6 +212,7 @@ https://clips.kick.com/clips/b0/clip_01M85J7NYQXD0B3FT5FVX9SA2S/playlist.m3u8
 https://clips.kick.com/clips/b0/clip_01M9PJCP5PE268JES7SSZZ58KS/master.m3u8
 https://clips.kick.com/clips/b5/clip_01M7JX5F5CXB8RNAAX84NZ0554/playlist.m3u8
 https://clips.kick.com/clips/b5/clip_01M8ZF78K687M0Q4S60T449VPY/master.m3u8
+https://clips.kick.com/clips/b5/clip_01M9V20HRAZFXQT7H8YSQZKEY9/master.m3u8
 https://clips.kick.com/clips/b6/clip_01M7V77K453AEC9ZM251P9PJHJ/playlist.m3u8
 https://clips.kick.com/clips/b8/clip_01M85V6Y404NZT537MG4ZRQ1Q8/playlist.m3u8
 https://clips.kick.com/clips/b9/clip_01M7K2CSY85FYYBMTBF582WCKX/playlist.m3u8
@@ -275,6 +276,7 @@ https://clips.kick.com/clips/e8/clip_01M8597J68N8CG2EHZVDPY7G9B/playlist.m3u8
 https://clips.kick.com/clips/e8/clip_01M867Y713YV7JDF50X6PDMYD9/playlist.m3u8
 https://clips.kick.com/clips/ec/clip_01M832ZV7QV6D9Q1EA21VKTZBD/playlist.m3u8
 https://clips.kick.com/clips/ee/clip_01M78MXGPS9S0W5ZRPRXTVNCT3/playlist.m3u8
+https://clips.kick.com/clips/ee/clip_01M9TYK40BR84KBJERX8SPGZ6X/master.m3u8
 https://clips.kick.com/clips/ef/clip_01M7QV8QD7ATM5SM59J1HT5QH5/playlist.m3u8
 https://clips.kick.com/clips/ef/clip_01M833PA9B3YJSM06MHCFQJD73/playlist.m3u8
 https://clips.kick.com/clips/f1/clip_01M7Q5Y0AM65WB7NDSEBFCBNQS/playlist.m3u8
@@ -318,6 +320,7 @@ https://www.twitch.tv/acie/clip/LovelyCrunchySalsifyRlyTho-fvP_e7XYehg21bKJ
 https://www.twitch.tv/acie/clip/ObeseBrightLadiesTwitchRaid-uRJ1DUTPvffOKUxu
 https://www.twitch.tv/acie/clip/PeppyPeacefulStarlingShadyLulu-FbkcX75x7KrIFXKR
 https://www.twitch.tv/acie/clip/SlipperyFriendlyDragonflyBIRB-IeWtY4kYjFTFx4v8
+https://www.twitch.tv/acie/clip/SpikyGorgeousHornetPMSTwin-JltiF-lLVDWJdkDA
 https://www.twitch.tv/acie/clip/SpoopyPhilanthropicSaladWoofer-t8J87dK_FFcsVtbz
 https://www.twitch.tv/acie/clip/StupidRichMonkeyRlyTho-LmPTyxBw2Q67ALbh
 https://www.twitch.tv/adarklegacy/clip/MiniatureGentleChickenPupper-3sRaq67uGi6aSCq7
@@ -329,6 +332,7 @@ https://www.twitch.tv/adrianachechik_/clip/BoringBraveMageJKanStyle-alrvkFD9KJog
 https://www.twitch.tv/adrianachechik_/clip/CleanPiliableNuggetsOptimizePrime-_KGCzaCI1PxYhPYG
 https://www.twitch.tv/adrianachechik_/clip/CleverPlumpZucchiniCeilingCat-NQD_JZAlS2xrTBrb
 https://www.twitch.tv/adrianachechik_/clip/CourageousCorrectDootWTRuck-ar6VtXbbe8w4tLJg
+https://www.twitch.tv/adrianachechik_/clip/CreativeGrossTrayOneHand-Ylt44tt4MdOsLV4Z
 https://www.twitch.tv/adrianachechik_/clip/CulturedPricklyShallotStinkyCheese-eyu1ePYuPqHqSePR
 https://www.twitch.tv/adrianachechik_/clip/DiligentHonorableKeyboardDatSheffy-3CBUMy1-8_jTN4KA
 https://www.twitch.tv/adrianachechik_/clip/EmpathicSneakyGuanacoRaccAttack-btS0rUe60n8LG9CG
@@ -354,6 +358,7 @@ https://www.twitch.tv/adrianachechik_/clip/VenomousSmokyPeachOpieOP-bRkmFMRdcATC
 https://www.twitch.tv/agent00/clip/AbrasiveArtsySwanDoubleRainbow-2gMbJ9Ep7llWNMzk
 https://www.twitch.tv/agent00/clip/CleanHelpfulPeanutDancingBanana-Pg-rif1eFuYeFt87
 https://www.twitch.tv/agent00/clip/FitSullenThymeDoritosChip-whr9holrUAXERsz7
+https://www.twitch.tv/aikobliss/clip/MildBombasticEggplantBloodTrail-PCYhUMk_xhrQ8Jo_
 https://www.twitch.tv/aishahsofey/clip/RudeGlutenFreeWhaleKlappa-TsNGLy-7HVasrNTg
 https://www.twitch.tv/aishahsofey/clip/TenuousDirtySaladPartyTime-WJ3uhsMB-Fvd5Ao9
 https://www.twitch.tv/alekslevo/clip/DeterminedTransparentJalapenoSeemsGood-yef2wTs6TCgC6v49
@@ -423,6 +428,7 @@ https://www.twitch.tv/aryssa614/clip/ZanyColdbloodedSushiPoooound-oxmKsQPNGlPVlL
 https://www.twitch.tv/ashswag/clip/PoliteGoldenVanillaTheRinger-_OR0jZCbK2xXoDh9
 https://www.twitch.tv/asianjeff/clip/BlatantExquisiteMonitorGrammarKing-KZJb61NKnli7x9PO
 https://www.twitch.tv/atl770er/clip/BlazingGloriousJaguarMcaT-3FFVw6mkDYmOTZ8-
+https://www.twitch.tv/avery/clip/AmericanSteamyNuggets4Head-BDLc7umxc40Mpdwp
 https://www.twitch.tv/avoidingthepuddle/clip/EmpathicLitigiousTurtleShadyLulu-kKjUS1498zVbxMOw
 https://www.twitch.tv/avoidingthepuddle/clip/HotAlluringThymePrimeMe-lvbeIBMks2AhH_Ml
 https://www.twitch.tv/avoidingthepuddle/clip/LittleStylishPastaBatChest-i4cAgYxPSHJNxCg5
@@ -432,6 +438,7 @@ https://www.twitch.tv/avoidingthepuddle/clip/StylishAuspiciousMonitorTBTacoLeft-
 https://www.twitch.tv/ayofatnap/clip/EagerTalentedEelCclamChamp-bgz6Nd2WyuEf8vL8
 https://www.twitch.tv/badgalshay/clip/BreakableSucculentBeaverFutureMan-ByCJxM0Gyh0OHT4A
 https://www.twitch.tv/badgalshay/clip/FragileAstuteFiddleheadsCeilingCat-oSar5QFPir8BLx6r
+https://www.twitch.tv/badgalshay/clip/HumbleSpookyPuddingBrokeBack-kINi1GgaY38rubIn
 https://www.twitch.tv/banksatkin/clip/CorrectSullenFoxShadyLulu-xtyeuqtUa10BOQMC
 https://www.twitch.tv/banksatkin/clip/FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n
 https://www.twitch.tv/banksatkin/clip/InterestingArbitraryTrayCeilingCat-3QfGX42WbJRVW0Ct
@@ -472,6 +479,7 @@ https://www.twitch.tv/breesknees/clip/PrettyTrustworthyGarageKappaPride-7YrErpz7
 https://www.twitch.tv/brixberry/clip/DignifiedTacitPancakeCmonBruh-5II9OnAc0JkyVLNS
 https://www.twitch.tv/brookeab/clip/BlueYawningPterodactylPogChamp-xgPGzl-KGP7fINah
 https://www.twitch.tv/brookeab/clip/ScrumptiousRoughTitanCurseLit-0A9qs2RY5eNuB859
+https://www.twitch.tv/brucedropemoff/clip/EnthusiasticFastTurnipTheThing-xaxZcGWt6hP_JU6O
 https://www.twitch.tv/brucedropemoff/clip/SeductiveFilthyLyrebirdPupper-lZ0ZwGjRIEIZTKk0
 https://www.twitch.tv/brucegreene/clip/FunnyAverageDiamond4Head-rUU4lEnhtbjGMkPr
 https://www.twitch.tv/brycexd/clip/CallousInspiringRuffSuperVinlin-ZORXxsZrAvTCjx7k
@@ -480,6 +488,7 @@ https://www.twitch.tv/brycexd/clip/SmoggyCrepuscularSkirretKevinTurtle-aLoWMMs8k
 https://www.twitch.tv/buni/clip/StylishToughCobblerKippa-HpZJEq_JPiG03t4D
 https://www.twitch.tv/burn/clip/BusyTubularGiraffeVoteYea-038PjE8kJBhX1VTH
 https://www.twitch.tv/cam2r/clip/CuriousOpenPuddingAMPTropPunch-Bo68WNbxgguqArnE
+https://www.twitch.tv/captain_tubesocks/clip/FragileProudArmadilloHumbleLife-tH-S_81yLHEGePtX
 https://www.twitch.tv/captain_tubesocks/clip/KitschyCrackyDugongBudBlast-h5oPFodrJtfCPfuS
 https://www.twitch.tv/carla/clip/SpinelessMiniatureMonitorJebaited-H-xUc9E7SfBG-9jn
 https://www.twitch.tv/carla/clip/TriangularCarelessThymeTheTarFu-QY7nvSGcqczjkoX8
@@ -529,6 +538,7 @@ https://www.twitch.tv/catsen/clip/BigTastySardineMikeHogu-HSbHk2g2kPpQw0sS
 https://www.twitch.tv/catsen/clip/CovertPiliableOctopusArgieB8-P00KoghihEu3nPzM
 https://www.twitch.tv/catsen/clip/EncouragingLazyPuffinOpieOP-ov-lnLMLmLVwqtp7
 https://www.twitch.tv/catsen/clip/HorribleImportantLampVoteYea-cQrKnzH9bO9PKn8J
+https://www.twitch.tv/catsen/clip/PerfectCaringGalagoHeyGuys-qoy87tZYFRPfembh
 https://www.twitch.tv/catsen/clip/RamshackleRelievedLasagnaSMOrc-prDydOHo6UPAmCra
 https://www.twitch.tv/chatterbox/clip/AmazonianBadGarbageKappa-WKb3lEDTJjhFRv4k
 https://www.twitch.tv/chatterbox/clip/EndearingSourFerretTinyFace-5Zy1_7Nlq9d1BG5F
@@ -538,6 +548,7 @@ https://www.twitch.tv/cheesebuild_/clip/BlightedUgliestHerdFailFish-aTnAhA1ML5tM
 https://www.twitch.tv/chh4ll/clip/OnerousIcyDragonflyLeeroyJenkins-K1hHCBw6p-7rxenP
 https://www.twitch.tv/chiblee/clip/AgileWimpyGalagoHotPokket-bKauWuESiYWiWCZh
 https://www.twitch.tv/chiblee/clip/EmpathicGenerousCamelRedCoat-yowVmn1Zwh7_w5jn
+https://www.twitch.tv/chiblee/clip/OddPuzzledLionMoreCowbell-7HRfajC4DZ5EQoi1
 https://www.twitch.tv/chiblee/clip/PiliableDistinctMochaRiPepperonis-44-iNPiqFHzxGHpZ
 https://www.twitch.tv/chloe__irl/clip/CuteCulturedApeKappaClaus-2c2xTfJUrgtGY_bD
 https://www.twitch.tv/chloeyummyyy/clip/AlertObliqueAardvarkBuddhaBar-fFt19-3FIwT0jXvn
@@ -580,6 +591,8 @@ https://www.twitch.tv/cohhcarnage/clip/ShinyEagerStarHeyGirl-5YZBePJA3AAfS2cD
 https://www.twitch.tv/cohhcarnage/clip/ShortImpossibleWolverineKeyboardCat-en7eFJbCWLmm6DiJ
 https://www.twitch.tv/cohhcarnage/clip/SmokyBusyPartridgeFrankerZ-Klg3a7W4IQiSRnr5
 https://www.twitch.tv/crayator/clip/FurtiveAbnegateKittenCoolStoryBro-WigbmARSp8coeXzp
+https://www.twitch.tv/criken/clip/HeadstrongProductiveCiderPermaSmug-r-K4RNgQoJlkqyua
+https://www.twitch.tv/criken/clip/PreciousPricklyCheddarCmonBruh-hWTG7BfjSbvSQs0f
 https://www.twitch.tv/daddydimmutv/clip/ConsiderateHonorableDumplingsFreakinStinkin-_rLuTzmtdJ0pE1Fb
 https://www.twitch.tv/daddydimmutv/clip/EntertainingLongPlumBloodTrail-7RHXZyiMG1DpzLDZ
 https://www.twitch.tv/daddydimmutv/clip/NaiveAverageHedgehogTheThing-TK2EpeEAv5R97ZT5
@@ -664,6 +677,7 @@ https://www.twitch.tv/elina/clip/FrailGleamingPidgeonRitzMitz-5vm2pOPrlayS0fQx
 https://www.twitch.tv/elina/clip/FuriousAnnoyingHamsterWutFace-riE6nZviSvqeEGWH
 https://www.twitch.tv/elina/clip/LachrymoseBlitheSkunkOMGScoots-xVPSf9We1pSbzqj_
 https://www.twitch.tv/elina/clip/RelievedCautiousCobblerTooSpicy-tMsrcXhAgWrki2Sc
+https://www.twitch.tv/elio/clip/CharmingMoistRhinocerosPastaThat-zYcv8_qYq2QXtA5L
 https://www.twitch.tv/emiru/clip/ConcernedPlausibleAsteriskSeemsGood-RfBOjoYKNgnzyWSH
 https://www.twitch.tv/emiru/clip/CorrectRealMallardMoreCowbell-1pzGluvk-BuA2QW6
 https://www.twitch.tv/emiru/clip/EphemeralBlightedEndiveRitzMitz-vMm-SAxCm-1JgWbs
@@ -684,6 +698,7 @@ https://www.twitch.tv/everybodyh8zlee/clip/PeppyRacyMeerkatLitty-TJ_p4MkoT7_LORc
 https://www.twitch.tv/everybodyh8zlee/clip/SilkyWrongRatSaltBae-H_5yv05SMDQTxryj
 https://www.twitch.tv/eviemeowie/clip/StormyAbstruseTubersFreakinStinkin-WcoQ6j5V34NnsVKX
 https://www.twitch.tv/extraemily/clip/NastyConfidentOpossumPupper-x1E5ITWpFfmVq4K3
+https://www.twitch.tv/fallenshadow/clip/EvilMoralCaribouDatBoi-EP2Ah5wJhfQBozYz
 https://www.twitch.tv/fallenshadow/clip/RelatedPerfectToothDerp-5ZcciaNPg00V46KR
 https://www.twitch.tv/fanfan/clip/DoubtfulEagerWasabiHeyGirl-UmXLeySzfE-B-YJw
 https://www.twitch.tv/fanfan/clip/EnergeticMoralDugongDatSheffy-KeVLMe0BiNIzzPbI
@@ -724,6 +739,7 @@ https://www.twitch.tv/fuslie/clip/WealthyOddChickpeaKreygasm-0Yin1VTZ5BNjDjtz
 https://www.twitch.tv/giantbomb/clip/CautiousFunHeronVoHiYo-UnUlQ3Hu3d8J6PMI
 https://www.twitch.tv/gingy/clip/DoubtfulEmpathicKaleBuddhaBar-2MRjvjgfDqa0BQDW
 https://www.twitch.tv/gingy/clip/FreezingTalentedFlyRiPepperonis-oDsxk8PEissP4HIn
+https://www.twitch.tv/gingy/clip/IgnorantVastJuiceKlappa-3FJAuAXBElMjjhj2
 https://www.twitch.tv/gingy/clip/StupidLivelyWrenchOhMyDog-jUXBWlIRknuEMNqh
 https://www.twitch.tv/gmoneyyy152/clip/ImpossibleCrowdedWhaleKeyboardCat-Er7Jd0M6ZQtMwo5J
 https://www.twitch.tv/goatr2/clip/CarelessLaconicPancakeLitFam-Ii7A802JV6vlCbyO
@@ -910,6 +926,7 @@ https://www.twitch.tv/jill/clip/BlueBoldSparrowSpicyBoy-wht-8JEnNKPzj901
 https://www.twitch.tv/jill/clip/BombasticTriangularMushroomWow-R9P2XJk0cx4Q0JjV
 https://www.twitch.tv/jill/clip/ClumsyScrumptiousOxDatSheffy-RIBinqCKYhlujlzs
 https://www.twitch.tv/jill/clip/DeadGoodAlligatorDogFace-aIVOy1MiDLuuE5zU
+https://www.twitch.tv/jill/clip/FantasticStormyClintmullinsCeilingCat-yboufrUQ1qd7EAI3
 https://www.twitch.tv/jill/clip/JazzySmallGarbagePoooound-hXHtMpbxWpkuximv
 https://www.twitch.tv/jill/clip/SneakyAbnegateAlpacaNomNom-TGz7tAaHdWRNdtaq
 https://www.twitch.tv/jill/clip/StylishHardRingCoolCat-saowmtatTS_CjAZm
@@ -1534,16 +1551,20 @@ https://www.twitch.tv/king_wolfe_/clip/SavageEphemeralSwanPMSTwin-CdV0_Uj1h7SAGk
 https://www.twitch.tv/kingslyag/clip/SavagePlacidWrenSmoocherZ-HkzqIQIifqM2rIP7
 https://www.twitch.tv/kingwoolz/clip/GentleBetterBubbleteaCurseLit-juXe-AOh-reFmJBS
 https://www.twitch.tv/kingwoolz/clip/ThankfulPiliablePrariedogPrimeMe-Ub5zpoHpUObxhbVz
+https://www.twitch.tv/kittyrawr/clip/GorgeousPlainRavenPanicBasket-Y5VqO9wAFnNLKPLS
 https://www.twitch.tv/kreekcraft/clip/WealthyEncouragingPuppyWutFace-1ekQNJ56Z27Hjjf-
 https://www.twitch.tv/kruzadar/clip/YummyAnimatedTofuTF2John-NbexAWZIOyN-aPwG
 https://www.twitch.tv/krysttl/clip/AcceptableBoredWerewolfBleedPurple-B5DT6oRR6JNAY9Nw
+https://www.twitch.tv/krysttl/clip/PleasantCogentBatWOOP-5bK3hmam6eSJfD8S
 https://www.twitch.tv/krysttl/clip/RelievedBoxyScallionPeanutButterJellyTime-LhZ0AftoMNvW-Nvy
 https://www.twitch.tv/krysttl/clip/TenderDignifiedMacaroniPraiseIt-LdJBGbQ0zxuNnt40
 https://www.twitch.tv/kurt0411/clip/SillyThoughtfulPepperAllenHuhu-TMm957cuQ1H83eGj
 https://www.twitch.tv/kutmaster_frenny/clip/StylishSpicySashimiHassanChop-TxmzhorWaSWSeGnj
 https://www.twitch.tv/kwesiblackslegacy/clip/DoubtfulHelplessStarlingKippa-6-bBxi2d3iFXi5fN
 https://www.twitch.tv/kwesiblackslegacy/clip/GenerousRealDurianTakeNRG-9cgtmV9kI2jxjHXn
+https://www.twitch.tv/kwesiblackslegacy/clip/HonestZanyBubbleteaVoteYea-vQkb5SIr0VTsxD4J
 https://www.twitch.tv/kwesiblackslegacy/clip/ProductiveDeliciousNuggetsWoofer-IiOjDXTgirRc5zI8
+https://www.twitch.tv/kwesiblackslegacy/clip/ProductiveOnerousLarkKlappa-b9mBo2m_wupCydLT
 https://www.twitch.tv/kwoli/clip/CogentAdventurousDoveArsonNoSexy-BsJikkJTw7POayGt
 https://www.twitch.tv/kyedae/clip/CourteousResourcefulAlpacaAMPEnergy-ZGeH0x9xsnWXRMEl
 https://www.twitch.tv/kyedae/clip/EndearingAmazingRhinocerosUncleNox-EYzryYyhoxd67mWl
@@ -1554,14 +1575,17 @@ https://www.twitch.tv/kyootbot/clip/BitterCuteCurryAMPEnergyCherry-K6BOEEF9iySY-
 https://www.twitch.tv/kyootbot/clip/BlushingAgitatedStapleCharlietheUnicorn-sSzuDN2ZEfQknMAU
 https://www.twitch.tv/kyootbot/clip/BumblingDarkBorkMrDestructoid-3rbZf63PnW-vUisS
 https://www.twitch.tv/kyootbot/clip/ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M
+https://www.twitch.tv/kyootbot/clip/CoweringLittleOxFunRun-7ITqS78YCLAnXS5Y
 https://www.twitch.tv/kyootbot/clip/CrypticPlumpAlligatorCoolStoryBob-VssY5bqGNfcejDN3
 https://www.twitch.tv/kyootbot/clip/DifferentColorfulQueleaFeelsBadMan-ViYZV6WLUhUFbPwo
 https://www.twitch.tv/kyootbot/clip/EsteemedPoorSalsifyYouWHY-FCc4BAFFaXOtSbVp
+https://www.twitch.tv/kyootbot/clip/EvilZanyAsteriskDeIlluminati-J9ai9smfqSJrVu6A
 https://www.twitch.tv/kyootbot/clip/GiantSwissGnatAllenHuhu-pXTiBjGbQyAjOQve
 https://www.twitch.tv/kyootbot/clip/HardDistinctWheelPermaSmug-fUurYO12090P5H7T
 https://www.twitch.tv/kyootbot/clip/MagnificentSassyCattleTooSpicy-7Maiwo8yY97S9E0E
 https://www.twitch.tv/kyootbot/clip/ObservantCheerfulDuckLitFam-xiFlJ5S9iXVeA0EK
 https://www.twitch.tv/kyootbot/clip/PlausibleHappyTapirThunBeast-sqXQtNXy7KaTqhyF
+https://www.twitch.tv/kyootbot/clip/PrettyExcitedMangoNotATK-CCnX0RZl5Kwhl7tB
 https://www.twitch.tv/kyr_sp33dy/clip/ColdDoubtfulWebPMSTwin-dlxWZBRjFM2k0kfq
 https://www.twitch.tv/lacy/clip/AbrasiveTameQuailSquadGoals-tAXBTJhwRYMREnO9
 https://www.twitch.tv/lacy/clip/AbstruseGrossMetalMVGame-LfXvAGlp6PoHBBwk
@@ -1610,6 +1634,7 @@ https://www.twitch.tv/lirik/clip/ReliablePowerfulOilBatChest-ydNija0st6UB0byp
 https://www.twitch.tv/lirik/clip/ResilientRelievedWeaselYouWHY-Ez3C8mRcp0Dc0G91
 https://www.twitch.tv/lirik/clip/SilkyScrumptiousPepperNotLikeThis-IlJNCg2mEoL7QTd2
 https://www.twitch.tv/lirik/clip/WealthyAbstruseMilkLitFam-6UsM0hHPciGXtb6q
+https://www.twitch.tv/lorgodd/clip/SweetDistinctMageJebaited-3ExiqRPFIcdcXwYq
 https://www.twitch.tv/loserfruit/clip/BillowingConsiderateTriangleKreygasm-WUmogM_H33rokKXq
 https://www.twitch.tv/loserfruit/clip/BloodyImpartialPeafowlFeelsBadMan-Gqwf7kWGo0jpbY5u
 https://www.twitch.tv/loserfruit/clip/EncouragingThirstyBaguetteKreygasm-7ZbgQnv5Eq9VXdjp
@@ -1633,6 +1658,7 @@ https://www.twitch.tv/luckychamu/clip/AbstemiousBlindingSardineCoolCat-oNwsu-aHe
 https://www.twitch.tv/luckychamu/clip/AgileAwkwardScallionHotPokket-ol7piSdHhjXbZGlS
 https://www.twitch.tv/luckychamu/clip/GentleBelovedDaikonTwitchRPG-_wk4cu10cUKeGMAu
 https://www.twitch.tv/luckychamu/clip/GlamorousBitterToadBibleThump-D7CGiLmqjniKPDNe
+https://www.twitch.tv/luckychamu/clip/IronicVainStinkbugResidentSleeper-ExCEQPpmptc15HNS
 https://www.twitch.tv/luckychamu/clip/ObliqueDeafWerewolfTooSpicy-Jvvft-FbdePxAgVp
 https://www.twitch.tv/luckychamu/clip/SavageWimpyArugulaResidentSleeper-g-rbpAkz9euZAklu
 https://www.twitch.tv/ludwig/clip/AffluentSavageSageFloof-4bYi3a1D495j_Aoo
@@ -1674,6 +1700,7 @@ https://www.twitch.tv/maximilian_dood/clip/SquareSpunkyLlamaTheRinger-CRO107CjbM
 https://www.twitch.tv/mclavishh/clip/HelpfulIcyLampFloof-4fF9DoI5AoJmq6Pv
 https://www.twitch.tv/melipastel/clip/PiercingLitigiousPanFreakinStinkin-YcY2s9j1NTyxkpH9
 https://www.twitch.tv/melomelosss/clip/SteamyAntsyGerbilDoritosChip-RKspwLMpO9nYTDXI
+https://www.twitch.tv/michelleyroo/clip/ShinyAbnegateGrassPeoplesChamp-5MFDyX5ysltnNA0C
 https://www.twitch.tv/miltontpike1/clip/AstuteBashfulHamburgerSoBayed-oXNh0cjFe-xF9M4q
 https://www.twitch.tv/miltontpike1/clip/SeductiveTriumphantFerretThisIsSparta-2exbykhAyKDC66uC
 https://www.twitch.tv/missginadarling/clip/WimpyTawdryCocoaShazBotstix-6VNMZbDLZpb0koiR
@@ -1719,8 +1746,10 @@ https://www.twitch.tv/muvaellaivy/clip/BoringDepressedScorpionEleGiggle-5PD-wBRB
 https://www.twitch.tv/muvaellaivy/clip/CogentPowerfulFungusOSsloth-jrrLXve0fxzCpW9f
 https://www.twitch.tv/muvaellaivy/clip/ColdbloodedSpookyHummingbirdSwiftRage-BieocPPSBjJI0sJB
 https://www.twitch.tv/muvaellaivy/clip/CuteFancyTubersGrammarKing-bLHEVSO_A8Lxs3Fy
+https://www.twitch.tv/muvaellaivy/clip/GloriousSuspiciousSandwichImGlitch--yjA7zI_2IZ6wS2N
 https://www.twitch.tv/muvaellaivy/clip/PatientOddGullPanicVis-XwF8TVg9on6LQ4vK
 https://www.twitch.tv/muvaellaivy/clip/SullenDifficultGoatThunBeast-TiapkOnKLi0b0-Jz
+https://www.twitch.tv/muvaellaivy/clip/TangentialFrailGarbageBibleThump-GdPYCPB0hIUp7Lw7
 https://www.twitch.tv/muvaellaivy/clip/UglyQuaintFerretBrainSlug-AM0MC8h-Kh6c3LaD
 https://www.twitch.tv/nabiltoocrazy/clip/AttractivePunchySandpiperOpieOP-f3fqWr4-s2XtiiX0
 https://www.twitch.tv/nabiltoocrazy/clip/CheerfulPlausiblePidgeonPrimeMe-OdUxYvk2fnzFDonr
@@ -1730,6 +1759,8 @@ https://www.twitch.tv/nadia/clip/CorrectTenaciousLemurWTRuck-swNkFzW8fIj84JZg
 https://www.twitch.tv/nadia/clip/CrowdedSpicyHummingbirdNomNom-R2ZzKjWzBfbxkZFW
 https://www.twitch.tv/nadia/clip/CulturedObedientTardigradeKippa-WZvEBi8b8mrv288M
 https://www.twitch.tv/nadia/clip/DoubtfulAlertHorseRalpherZ-PRJ8EsXnYZX388z_
+https://www.twitch.tv/nadia/clip/ProductiveImpartialShrewDansGame-_ZnciUQGOZfHhajj
+https://www.twitch.tv/nexzou/clip/BloodyMoldyCoffeeBudStar-MCHOZ3ceoQnof-49
 https://www.twitch.tv/nickeh30/clip/AveragePluckyWallabyMingLee-rW_AgcYpEJg6czmu
 https://www.twitch.tv/nickeh30/clip/BlatantSmoggyEggPlanking-RSvYYu0d668x-gbE
 https://www.twitch.tv/nickeh30/clip/BlindingNeighborlyOxChocolateRain-ALweatmVZn5Z-rVQ
@@ -1773,6 +1804,7 @@ https://www.twitch.tv/nyanners/clip/EasyBoredPhoneKreygasm-NsriDs8F2vRdRTX3
 https://www.twitch.tv/nyanners/clip/ExquisiteSpotlessLardAllenHuhu-cp4eCOQ8W_XlHO0d
 https://www.twitch.tv/nyanners/clip/HardGoodOwlPastaThat-wHyr-UGLUbWZ6LhG
 https://www.twitch.tv/nyanners/clip/LongSuaveTigerBrainSlug-2E8JrxzWpUePq-s_
+https://www.twitch.tv/nyanners/clip/ObedientEasyOrcaBCWarrior-Mn2Sjqzz5w8rjT7k
 https://www.twitch.tv/nyanners/clip/QuaintTolerantThymeDancingBaby-hHyuHRpGcXazJ45s
 https://www.twitch.tv/nyanners/clip/SteamyCuriousChinchillaDxAbomb-C_nakJDiM9Y7tXPi
 https://www.twitch.tv/nyanners/clip/ThankfulCaringNeanderthalKevinTurtle-FzEhL5cnE4W5L-Ju
@@ -1870,6 +1902,7 @@ https://www.twitch.tv/ohnepixel/clip/WealthyResilientAsparagusTheTarFu-rp1M2ofty
 https://www.twitch.tv/ohnepixel/clip/WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg
 https://www.twitch.tv/ohnepixel/clip/WiseBusyStapleNononoCat--XYNEyYmRlr4KoEY
 https://www.twitch.tv/ohnepixel/clip/ZanyRudeEggnogLeeroyJenkins-gsZw2DK06w6ys6CQ
+https://www.twitch.tv/overezeggs/clip/InterestingUnsightlyBaboonAliens-Wsf1bGUc-mfOXXmI
 https://www.twitch.tv/paigethewitch/clip/ProtectiveAggressiveChickenThisIsSparta-EdQtAflfj6Q-1aTc
 https://www.twitch.tv/parasite/clip/ShakingAgileGoatOhMyDog-IkbzY5jzu8o1x5T7
 https://www.twitch.tv/parkenharbor/clip/AffluentFamousPuppyVoHiYo-PXDrib_LcagVmLnx
@@ -1877,6 +1910,7 @@ https://www.twitch.tv/parkenharbor/clip/AgileSpoopySangOSkomodo-x4ur4DGso3L8dOl-
 https://www.twitch.tv/parkenharbor/clip/CarelessCrunchyShrewYee-UjvWV2DH-kjWVm_D
 https://www.twitch.tv/parkenharbor/clip/HeadstrongSmoothMetalDatSheffy-kl601JL4uCNNL5y_
 https://www.twitch.tv/parkenharbor/clip/ObliqueNastyFoxUnSane-Woip_4pL4ENTMxMo
+https://www.twitch.tv/parkenharbor/clip/PrettiestSarcasticKeyboardKreygasm-HMe8aZ6vcQ2WJ4r9
 https://www.twitch.tv/parkenharbor/clip/SecretiveCogentDolphinM4xHeh-B-i7nykG0Ynii47E
 https://www.twitch.tv/parkenharbor/clip/ShortFriendlyGarbageAMPTropPunch-OJZbiyhboE7qUiP4
 https://www.twitch.tv/parkenharbor/clip/TolerantFlaccidMangoSuperVinlin-_RasnQIY3NJ048SN
@@ -1971,6 +2005,7 @@ https://www.twitch.tv/saber2080/clip/IncredulousBloodyCrabsKappaRoss-eoHFu3SB1LK
 https://www.twitch.tv/saber2080/clip/ObservantFriendlyDragonflyTBTacoLeft-med0X354WtI0uMBu
 https://www.twitch.tv/saber2080/clip/PricklyVibrantPlumberOpieOP-HVEocpLqaD3Bb-Dp
 https://www.twitch.tv/saber2080/clip/SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S
+https://www.twitch.tv/saiiren/clip/CuriousAlluringSeahorsePeteZaroll-l2-IbZrS4iK5uwrU
 https://www.twitch.tv/saiiren/clip/HealthyEnjoyableOwlSmoocherZ-_CEdBNMdJF-tuXNV
 https://www.twitch.tv/saiiren/clip/WiseBlushingBisonPermaSmug-2H6-qNZ-uhhflT8S
 https://www.twitch.tv/salmmus/clip/AthleticStupidSaladPJSugar-zPJMQyPf6c2880EB
@@ -2059,6 +2094,7 @@ https://www.twitch.tv/shylily/clip/ArtisticTangentialNuggetsSoonerLater-3BbZ9SbE
 https://www.twitch.tv/shylily/clip/BlindingPuzzledSquirrelDeIlluminati-A42UkwJeF-Zaw_7K
 https://www.twitch.tv/shylily/clip/BoredSincereWatercressTebowing-kMdeUzSANQYPQqWS
 https://www.twitch.tv/shylily/clip/DiligentChillyMangoRalpherZ-iV9kX9cCWBI3Z77p
+https://www.twitch.tv/shylily/clip/FragileLovelyClintBrokeBack-vdYnnZOqFsSImJTC
 https://www.twitch.tv/shylily/clip/HonorableObedientDragonflyPrimeMe-WPU0E2NaiH1WGiPq
 https://www.twitch.tv/shylily/clip/OptimisticTangentialAsparagusCopyThis-j1b-jQ_6zg1KahWx
 https://www.twitch.tv/shylily/clip/ShakingBoredFinchTooSpicy-GS0f4lfhZioJQVqb
@@ -2070,12 +2106,14 @@ https://www.twitch.tv/silky/clip/CogentLazyFlySeemsGood-Ylo5C7djrEyuOLhg
 https://www.twitch.tv/sixdadon87/clip/ArborealAdorableMinkPMSTwin-4FEKsoSt6NumMxyO
 https://www.twitch.tv/snapscube/clip/CharmingBigTruffleDAESuppy-MkEOwDTNuKcfN2Xo
 https://www.twitch.tv/snapscube/clip/CreativeObservantNightingaleTebowing-9Ord4mIySwq5GgHS
+https://www.twitch.tv/snapscube/clip/ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2
 https://www.twitch.tv/snapscube/clip/InnocentSmellyEelPunchTrees-cGUTaN5y_YvgVsa3
 https://www.twitch.tv/snapscube/clip/KawaiiWittyBarracudaRitzMitz-aFyvMX0jP1gnQ2D_
 https://www.twitch.tv/snapscube/clip/SpoopyPlacidWalrusFUNgineer-J8uklnT7REI2xvGe
 https://www.twitch.tv/snapscube/clip/StrangeSplendidCaribouJebaited-sGJYU2ZBQdN2RbMT
 https://www.twitch.tv/snapscube/clip/TangentialPoisedRhinocerosBIRB-2bn874F_golVqsWL
 https://www.twitch.tv/sneegsnag/clip/InquisitivePlayfulSnakePrimeMe-yt2lpMAAfYlOWkrQ
+https://www.twitch.tv/spamfish/clip/LongSuaveBottleDerp--FHzFjHDHeu42FFT
 https://www.twitch.tv/spamfish/clip/RealAwkwardCroissantNerfBlueBlaster-k9Ae2mOtSBYg_Smu
 https://www.twitch.tv/spite/clip/AbnegateConcernedCougarTheRinger-eZ8RzUQwLtLOhr2f
 https://www.twitch.tv/spite/clip/CleanCarefulLapwingPermaSmug-3W0_iCAwYsq-C3km
@@ -2103,13 +2141,16 @@ https://www.twitch.tv/stableronaldo/clip/SpeedyGlutenFreeReindeerMcaT-0k9_I-_v5S
 https://www.twitch.tv/stableronaldo/clip/VenomousHungryBasenjiFloof-5OapJlOj4TKF8-Dd
 https://www.twitch.tv/stormfall33/clip/AmazingArtisticSrirachaTwitchRPG-Fh3MWtwI8W63FdaE
 https://www.twitch.tv/stormfall33/clip/CogentLuckyMelonYouWHY-Yj8y0TBCA7oGjj2N
+https://www.twitch.tv/stormfall33/clip/CuriousTrustworthyBananaBrainSlug-hQRpOVIqOYj2RT19
 https://www.twitch.tv/stormfall33/clip/HonestDelightfulPigeonFeelsBadMan-WDRLOhUsGf1rnD6S
 https://www.twitch.tv/stormfall33/clip/LovelyGoodLeopardNerfBlueBlaster-F2Yh-xemxlMMWGMd
+https://www.twitch.tv/stormfall33/clip/MildSuperWrenchFUNgineer-gqrPjJOl9CJidwj4
 https://www.twitch.tv/stormfall33/clip/PhilanthropicAbstruseShallotPMSTwin-TOcybDNuhb1P33cH
 https://www.twitch.tv/stormfall33/clip/ScaryBoredAppleNononoCat-Qjk6rnx_eJS2LVOw
 https://www.twitch.tv/stormfall33/clip/ScrumptiousInexpensiveDunlinTakeNRG-giOCCQooZ_XdVvRM
 https://www.twitch.tv/stormfall33/clip/SparklyDeliciousOysterKappaRoss-m7xkhO4JHZ0xE8pq
 https://www.twitch.tv/stormfall33/clip/ThoughtfulSuaveDootKlappa-uFYn5D20EkMQSCNL
+https://www.twitch.tv/stormfall33/clip/WealthyModernMangetoutMcaT-UO2wn7ZybTHqNQUX
 https://www.twitch.tv/strippin/clip/DeadSilkyDootTheThing-ZHyFvYzwkHhWU5ad
 https://www.twitch.tv/suko/clip/GentleVainAlmondNononoCat-nh92icPitmlMOsZj
 https://www.twitch.tv/summit1g/clip/BlatantHyperGnatCharlietheUnicorn-yW9d0zz4gd1Bz1jT
@@ -2277,6 +2318,7 @@ https://www.twitch.tv/vinesauce/clip/UgliestOutstandingDolphinMrDestructoid-Ixsf
 https://www.twitch.tv/vinesauce/clip/WiseEncouragingPigeonSeemsGood-2aVqju5xbYlmapLZ
 https://www.twitch.tv/vinesauce/clip/WrongHorribleGuanacoKappa-4myeU7OlICqMzcLp
 https://www.twitch.tv/vtubermochi/clip/EphemeralGrossBulgogiDendiFace-5FeeRkTZeaHyqvOt
+https://www.twitch.tv/watchzer0/clip/PricklyLitigiousDogWTRuck-tKbwwzS8lIaBA9-t
 https://www.twitch.tv/wayneradiotv/clip/EsteemedBlushingDolphinItsBoshyTime-pdt2BztCxHVGYhkf
 https://www.twitch.tv/whatifjulia/clip/ColdbloodedProudTarsierDansGame-SvFGDTfnlT0h4DnE
 https://www.twitch.tv/whatifjulia/clip/GleamingEnergeticStingrayAsianGlow-G6CypBiVs2B4OXNw
