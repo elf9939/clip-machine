@@ -7,7 +7,8 @@ Avoid: gambling/casino segments.
 - Never gambling/slots/casino segments, strip clubs or anything sexual (TikTok hides them from For You).
 - Hashtags: #adinross #adin #kick plus 2-3 that fit (#streamer #funny #fyp); add #gta6 #gtavi only when it is GTA 6.
 
-## What is working (auto-updated 2026-12-21)
+## What is working (auto-updated 2026-12-22)
 Top posts this week — make more like these:
+- 0 views: "This stream is actually getting out of hand 💀 Follow so you "
 - 0 views: "Bro thinks he's a professional fisherman 💀 Follow so you don"
 - 0 views: "Cuffem was fighting for his life right here 💀 Follow for dai"
