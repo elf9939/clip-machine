@@ -4,8 +4,8 @@ Hooks: "<Streamer> completely lost it after...", "<Streamer> did NOT expect this
 Hashtags pool: #xqc #jynxzi #lacy #caseoh #stableronaldo #streamer #drama #funny #fyp #crashout
 Avoid: Sneako political/religious rants (always skip those).
 
-## What is working (auto-updated 2026-12-23)
+## What is working (auto-updated 2026-12-24)
 Top posts this week — make more like these:
-- 806 views: "He really went with Bartlett University 💀 Follow for daily J"
-- 568 views: "He really took over the whole game 🏀 Follow so you don't mis"
-- 435 views: "Bro is always on maximum energy 💀 Follow for daily Jynxzi cl"
+- 815 views: "He really went with Bartlett University 💀 Follow for daily J"
+- 754 views: "Bro turned a chess match into full war 💀 Follow for daily Jy"
+- 570 views: "Bro is always on maximum energy 💀 Follow for daily Jynxzi cl"
