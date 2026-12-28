@@ -7,8 +7,8 @@ Hashtags pool: #kaicenat #kai #amp #streamer #funny #fyp
 - Never gambling/slots/casino segments, strip clubs or anything sexual (TikTok hides them from For You).
 - Hashtags: #kaicenat #kai #amp plus 2-3 that fit (#streamer #funny #fyp); add #gta6 #gtavi only when it is GTA 6.
 
-## What is working (auto-updated 2026-12-27)
+## What is working (auto-updated 2026-12-28)
 Top posts this week — make more like these:
-- 286 views: "Bro realized what he just said 😭 Follow for every Kai stream"
-- 283 views: "Kai really wants his mom playing Elden Ring 💀 Follow for eve"
-- 272 views: "Bro really thinks he is one of them 💀 Follow for every Kai s"
+- 273 views: "Bro really thinks he is one of them 💀 Follow for every Kai s"
+- 270 views: "Kai was not expecting that 💀 Follow for the best Kai moments"
+- 265 views: "Kai could not believe what he was looking at 💀 Follow for ev"
