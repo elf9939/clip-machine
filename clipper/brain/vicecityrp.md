@@ -4,8 +4,8 @@ Hooks: describe the situation: "Cop almost runs Nino over, then argues".
 Hashtags pool: #gtarp #nopixel #gta5 #roleplay #fyp #ramee #buddha
 Avoid: clips that are just menus/inventory with no talking.
 
-## What is working (auto-updated 2026-12-30)
+## What is working (auto-updated 2026-12-31)
 Top posts this week — make more like these:
-- 2338 views: "Bro realized he just ran over the wrong person 💀 Follow for "
-- 1973 views: "A new type of prejudice just dropped 🤡 Follow for more NoPix"
-- 1287 views: "Bro really gave the worst possible advice 💀 Follow — we clip"
+- 3522 views: "Bro realized he just ran over the wrong person 💀 Follow for "
+- 1997 views: "A new type of prejudice just dropped 🤡 Follow for more NoPix"
+- 1336 views: "Bro really gave the worst possible advice 💀 Follow — we clip"
